@@ -1,0 +1,10 @@
+PyQt6
+PyQt6-Fluent-Widgets
+chromadb
+sentence-transformers
+fastapi
+uvicorn
+pydantic
+numpy
+pyperclip
+pyinstaller
